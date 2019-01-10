@@ -346,6 +346,7 @@ ControllerRegister.addToRouter(method,patten,r *ControllerInfo) {
 ```
 
 这里小结beego 的核心流程图如下：
+![image](https://raw.githubusercontent.com/wiki/enchoxu/beego/beego_http.jpg)
 
 
 
